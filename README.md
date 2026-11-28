@@ -8,7 +8,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/amanraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/aman-raj-1a318128a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:amancodes6@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" alt="Email" /></a>
 <a href="https://instagram.com/aman.tripathi2"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <img src="https://komarev.com/ghpvc/?username=amancodes8&style=for-the-badge&color=4f46e5&label=PROFILE+VIEWS" alt="Profile views" />
@@ -116,13 +116,6 @@ const aman = {
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=amancodes8&bg_color=00000000&color=06b6d4&line=4f46e5&point=06b6d4&area=true&area_color=4f46e5&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amancodes8/amancodes8/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/amancodes8/amancodes8/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contributions" />
-</picture>
 
 </div>
 
