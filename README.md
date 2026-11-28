@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:4f46e5,100:06b6d4&text=Aman%20Raj&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Full-stack%20%C2%B7%20AI%2FML%20%C2%B7%20Backend&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Aman Raj — Full-stack, AI/ML, Backend" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:4f46e5,100:06b6d4&text=Aman%20Raj&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Aman Raj — Software Engineer" />
 
 <a href="https://github.com/amancodes8">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=620&lines=I+build+backends+that+hold+up+in+production.;MERN+%C2%B7+FastAPI+%C2%B7+LangChain+%C2%B7+RAG;Hackathon+winner+%C2%B7+ECS+%40+JIIT+Noida;Currently+shipping+voice+and+AI+agents." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=Backend-first+full-stack+developer.;I+turn+ideas+into+APIs+people+can+depend+on.;Building+voice+agents%2C+RAG+pipelines+and+AI+tools.;Hackathon+winner+%C2%B7+JIIT+Noida+%2727." alt="Typing intro" />
 </a>
 
 <br/>
@@ -17,18 +17,24 @@
 
 <br/>
 
-## About
+## Hi, I'm Aman
 
-```ts
-const aman = {
-  role: "Full-stack developer, backend-leaning",
-  studying: "B.Tech ECS, JIIT Noida (class of 2027)",
-  builds: ["REST APIs at scale", "voice agents", "RAG pipelines", "OCR + NLP tooling"],
-  wins: ["Hackathon winner, IGDTU x Microsoft Gurugram"],
-  based: "Noida, India",
-  openTo: ["SDE roles", "backend / AI internships", "interesting collaborations"],
-};
-```
+I like the half of software nobody screenshots: the APIs, auth, data models and deploys that decide whether a product survives real users. I build that part properly, then put a clean front end on top.
+
+Lately that means **voice agents, RAG pipelines and AI tools** that do something useful instead of just demoing well.
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>150+</h3>API endpoints shipped on one platform</td>
+    <td align="center" width="25%"><h3>45+</h3>public repositories</td>
+    <td align="center" width="25%"><h3>Winner</h3>IGDTU hackathon at Microsoft Gurugram</td>
+    <td align="center" width="25%"><h3>2027</h3>B.Tech ECS, JIIT Noida</td>
+  </tr>
+</table>
+
+**Open to** SDE and backend / AI roles, and to anyone building something ambitious. [Say hi on LinkedIn](https://www.linkedin.com/in/aman-raj-1a318128a/).
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
 
 ## Featured work
 
@@ -85,6 +91,8 @@ const aman = {
 
 </details>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
+
 ## Toolbox
 
 <div align="center">
@@ -102,6 +110,8 @@ const aman = {
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
+
 ## GitHub activity
 
 <div align="center">
@@ -113,9 +123,6 @@ const aman = {
 
 <img src="https://streak-stats.demolab.com?user=amancodes8&hide_border=true&background=00000000&ring=4f46e5&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=94a3b8&currStreakNum=94a3b8&sideNums=94a3b8&dates=64748b&stroke=1e293b" alt="Contribution streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amancodes8&bg_color=00000000&color=06b6d4&line=4f46e5&point=06b6d4&area=true&area_color=4f46e5&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
 
 </div>
 
