@@ -2,7 +2,7 @@
  "since": "2023-12-21",
  "repos": 42,
  "stars": 1,
- "merged_prs": 6,
+ "merged_prs": 19,
  "languages": {
   "TypeScript": 2018714,
   "JavaScript": 1944695,
@@ -1495,11 +1495,11 @@
    "forks": 1,
    "language": "TypeScript"
   },
-  "eva": {
-   "pushed": "2026-09-21",
+  "preflight": {
+   "pushed": "2026-02-22",
    "stars": 0,
-   "forks": 2,
-   "language": "TypeScript"
+   "forks": 0,
+   "language": "JavaScript"
   },
   "mindecho": {
    "pushed": "2025-12-01",

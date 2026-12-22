@@ -12,36 +12,90 @@
     ["Open to", "SDE, backend and AI roles"]
   ],
   "strata": [
-    {"name": "Interface", "note": "what people see", "items": [["react", "React"], ["nextdotjs", "Next.js"], ["tailwindcss", "Tailwind"], ["framer", "Motion"]]},
-    {"name": "Services", "note": "where requests land", "items": [["nodedotjs", "Node.js"], ["express", "Express"], ["fastapi", "FastAPI"], ["flask", "Flask"]]},
-    {"name": "Intelligence", "note": "models and retrieval", "items": [["googlegemini", "Gemini"], ["langchain", "LangChain"], ["pytorch", "PyTorch"], ["tensorflow", "TensorFlow"], ["opencv", "OpenCV"]]},
-    {"name": "Data", "note": "what has to survive", "items": [["mongodb", "MongoDB"], ["postgresql", "Postgres"], ["supabase", "Supabase"]]},
-    {"name": "Bedrock", "note": "everything rests on this", "items": [["typescript", "TypeScript"], ["javascript", "JavaScript"], ["python", "Python"], ["cplusplus", "C++"], ["docker", "Docker"]]}
+    {
+      "name": "Interface",
+      "note": "what people see",
+      "items": [
+        ["react", "React"],
+        ["nextdotjs", "Next.js"],
+        ["tailwindcss", "Tailwind"],
+        ["framer", "Motion"]
+      ]
+    },
+    {
+      "name": "Services",
+      "note": "where requests land",
+      "items": [
+        ["nodedotjs", "Node.js"],
+        ["express", "Express"],
+        ["fastapi", "FastAPI"],
+        ["flask", "Flask"]
+      ]
+    },
+    {
+      "name": "Intelligence",
+      "note": "models and retrieval",
+      "items": [
+        ["googlegemini", "Gemini"],
+        ["langchain", "LangChain"],
+        ["pytorch", "PyTorch"],
+        ["tensorflow", "TensorFlow"],
+        ["opencv", "OpenCV"]
+      ]
+    },
+    {
+      "name": "Data",
+      "note": "what has to survive",
+      "items": [
+        ["mongodb", "MongoDB"],
+        ["postgresql", "Postgres"],
+        ["supabase", "Supabase"]
+      ]
+    },
+    {
+      "name": "Bedrock",
+      "note": "everything rests on this",
+      "items": [
+        ["typescript", "TypeScript"],
+        ["javascript", "JavaScript"],
+        ["python", "Python"],
+        ["cplusplus", "C++"],
+        ["docker", "Docker"]
+      ]
+    }
   ],
   "projects": [
     {
-      "id": "cicr", "repo": "amancodes8/CICRCombined", "title": "CICR Connect",
+      "id": "cicr",
+      "repo": "amancodes8/CICRCombined",
+      "title": "CICR Connect",
       "pitch": "The home base of a college robotics club: teams, projects, meetings, inventory and chat behind role-based access.",
       "facts": ["149 API routes", "31 data schemas", "AES-256-GCM field encryption"],
       "stack": "React, Node.js, Express, MongoDB",
       "demo": "https://cicr-combined.vercel.app"
     },
     {
-      "id": "eva", "repo": "amanraj-ctrl/EVA", "title": "EVA",
-      "pitch": "A private, voice-driven assistant for macOS. It runs tools on your machine and asks before it does anything sensitive.",
-      "facts": ["28 system tools", "On-device speech and OCR", "Tiered permissions"],
-      "stack": "TypeScript, Objective-C, Apple Vision",
-      "demo": null
+      "id": "preflight",
+      "repo": "amancodes8/Hackfest2.0",
+      "title": "Preflight",
+      "pitch": "Paste in emails, chats and notes. It pulls out the requirements, flags the conflicts and writes the business brief.",
+      "facts": ["Conflict detection", "Live generation progress", "Chat with the finished brief"],
+      "stack": "React, Node.js, Express, Gemini",
+      "demo": "https://hackfest2-0.vercel.app"
     },
     {
-      "id": "mindecho", "repo": "amancodes8/MindEchoN2", "title": "MindEcho",
+      "id": "mindecho",
+      "repo": "amancodes8/MindEchoN2",
+      "title": "MindEcho",
       "pitch": "A wellbeing companion that talks with you, reads emotion from your face inside the browser, and hosts group video calls.",
       "facts": ["Emotion sensing stays on device", "Multilingual voice", "Group calls"],
       "stack": "React, Node.js, Gemini, Socket.io, Agora",
       "demo": "https://mindechofrontend.vercel.app"
     },
     {
-      "id": "spectral", "repo": "amancodes8/Spectral-Bridge", "title": "Spectral Bridge",
+      "id": "spectral",
+      "repo": "amancodes8/Spectral-Bridge",
+      "title": "Spectral Bridge",
       "pitch": "Fills the gaps in broken waveforms: a cubic spline draws the first guess and a residual neural network corrects it.",
       "facts": ["Conv1D residual network", "Spline baseline", "Notebook pipeline"],
       "stack": "Python, PyTorch, SciPy",
@@ -55,7 +109,21 @@
     ["instagram", "Instagram", "https://www.instagram.com/aman.tripathi2/"]
   ],
   "colors": {
-    "ink": "#EAF0FF", "mute": "#9AA6CC", "cyan": "#4DE8FF", "blue": "#3D7DFF", "violet": "#8A63FF", "magenta": "#FF5CA8",
-    "depth": [[0, "#0A1238"], [0.1, "#081530"], [0.3, "#080E22"], [0.52, "#090A1A"], [0.74, "#0E0A22"], [0.9, "#190C33"], [1, "#220D40"]]
-  }
+    "ink": "#EAF0FF",
+    "mute": "#9AA6CC",
+    "cyan": "#4DE8FF",
+    "blue": "#3D7DFF",
+    "violet": "#8A63FF",
+    "magenta": "#FF5CA8",
+    "depth": [
+      [0, "#0A1238"],
+      [0.1, "#081530"],
+      [0.3, "#080E22"],
+      [0.52, "#090A1A"],
+      [0.74, "#0E0A22"],
+      [0.9, "#190C33"],
+      [1, "#220D40"]
+    ]
+  },
+  "mark": ["#.#.#", "#####", "#####", "#####", ".###."]
 }

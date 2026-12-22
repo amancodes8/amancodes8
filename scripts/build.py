@@ -207,7 +207,7 @@ def crest_cells():
 
 CELLS = crest_cells()
 # The account's original pattern stays on as the small logo after a photo replaces it.
-MARK = CELLS or [(x, y) for y, row in enumerate(["#.#.#", "#####", "#####", "#####", ".###."]) for x, c in enumerate(row) if c == "#"]
+MARK = CELLS or [(x, y) for y, row in enumerate(CFG["mark"]) for x, c in enumerate(row) if c == "#"]
 
 
 def crest(x, y, size, fill, animate=False):
@@ -582,10 +582,11 @@ def telemetry(p):
     dial += f'<circle r="{r0 - 3:.0f}" fill="#060A1C" stroke="{CYAN}" stroke-opacity=".6"/>' + text(0, 6, str(year), "display", 25 if m else 31, "#fff", "middle") + text(0, 21 if m else 24, "12 months", "body", 11 if m else 12, MUTE, "middle")
     p.add(f'<g transform="translate({cx} {cy})">{dial}</g>')
     # readouts
-    years = (datetime.date.fromisoformat(DATA["year"][-1][0]) - datetime.date.fromisoformat(DATA["since"])).days // 365
+    age = (datetime.date.fromisoformat(DATA["year"][-1][0]) - datetime.date.fromisoformat(DATA["since"])).days
+    span = (age // 365, "year") if age >= 365 else (age // 30, "month")
     facts = [(DATA["lifetime"], "contributions, all time"), (DATA["active_days"], "days with a contribution"), (DATA["longest_streak"], "day longest streak"),
-             (DATA["repos"], "public repositories"), (DATA["merged_prs"], "pull requests merged"), 
-             (DATA["stars"], "stars earned") if DATA["stars"] >= 10 else (years, "years on GitHub")]
+             (DATA["repos"], "public repositor" + ("y" if DATA["repos"] == 1 else "ies")), (DATA["merged_prs"], "public PRs merged"), 
+             (DATA["stars"], "stars earned") if DATA["stars"] >= 10 else (span[0], span[1] + "s" * (span[0] != 1) + " on GitHub")]
     X, Y, cols, rh = (p.x, 420, 2, 66) if m else (452, 126, 2, 74)
     W = p.r - X
     for i, (v, label) in enumerate(facts):
@@ -596,7 +597,8 @@ def telemetry(p):
     y = Y + 3 * rh + (6 if m else 14)
     total = sum(DATA["languages"].values())
     ls = list(DATA["languages"].items())[:4]
-    ls.append(("Other", total - sum(n for _, n in ls)))
+    if total > sum(n for _, n in ls):
+        ls.append(("Other", total - sum(n for _, n in ls)))
     cols_ = [CYAN, BLUE, VIOLET, MAGENTA, MUTE]
     p.add(text(X, y + 4, "Public code by size", "mono", 11, MUTE))
     x, y = X, y + 14
@@ -609,7 +611,7 @@ def telemetry(p):
     p.add(f'<g clip-path="url(#lang)">{bar}<rect x="{X}" y="{y}" width="60" height="14" fill="#fff" opacity=".3" style="animation:run 6s linear infinite;transform:translateX(-80px)"/></g>')
     lx, ly = X, y + 34
     for (name, n), c in zip(ls, cols_):
-        label = f"{name.replace(' Notebook', '')} {100 * n / total:.0f}%"
+        label = f"{name.replace(' Notebook', '')} {100 * n / total:.0f}%".replace(" 0%", " <1%")
         lw = tw(label, "body", 12.5) + 30
         if lx + lw - 14 > X + W:
             lx, ly = X, ly + 20
@@ -618,6 +620,14 @@ def telemetry(p):
 
 
 # ---------------------------------------------------------------- 5 drill field
+def field_shape(m):
+    """Shaft depth per sqrt(contribution), and the panel height needed to show the deepest one."""
+    ay, oy, lift, cap = (1.75, 132, 10, 82) if m else (3.1, 122, 16, 144)
+    k = min(14 if m else 25, cap / math.sqrt(max(n for _, n in DATA["year"]) or 1))
+    low = max([oy + (i // 7 + i % 7 + 2) * ay + lift + k * math.sqrt(n) for i, (_, n) in enumerate(DATA["year"]) if n] or [0])
+    return k, max(334 if m else 416, round(low + (66 if m else 84)))
+
+
 def field(p):
     m = p.m
     p.shaft()
@@ -628,7 +638,7 @@ def field(p):
     ax, ay = (5.55, 1.75) if m else (12.2, 3.1)
     ox, oy = p.x + 7 * ax, (132 if m else 122)
     pos = lambda w, d: (ox + (w - d) * ax, oy + (w + d) * ay)
-    deep = lambda n: (10 + 14 * math.sqrt(n)) if m else (16 + 25 * math.sqrt(n))
+    deep = lambda n: (10 if m else 16) + field_shape(m)[0] * math.sqrt(n)
     p.css += "@keyframes drop{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(var(--d));opacity:0}}@keyframes wave{0%,86%,100%{fill-opacity:.2}92%{fill-opacity:.75}}"
     p.defs += (f'<linearGradient id="sl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="{CYAN}" stop-opacity=".95"/><stop offset=".55" stop-color="{BLUE}" stop-opacity=".75"/><stop offset="1" stop-color="{VIOLET}" stop-opacity=".9"/></linearGradient>'
                f'<linearGradient id="sr" x1="0" y1="0" x2="0" y2="1"><stop stop-color="{BLUE}" stop-opacity=".9"/><stop offset=".55" stop-color="#2A3FB8" stop-opacity=".75"/><stop offset="1" stop-color="{MAGENTA}" stop-opacity=".9"/></linearGradient>')
@@ -670,15 +680,20 @@ def field(p):
         q = pos(i // 7 + .92, i % 7 + .92)
         y = q[1] + deep(top_day[1])
         when = datetime.date.fromisoformat(top_day[0]).strftime("%d %B").lstrip("0")
-        ex = q[0] + (26 if m else 44)
-        p.add(f'<path d="M{q[0]:.0f} {y:.0f}l{10 if m else 16} 12H{ex:.0f}" fill="none" stroke="{MAGENTA}"/><circle cx="{q[0]:.1f}" cy="{y:.1f}" r="3.2" fill="{MAGENTA}"/>',
-              text(ex + 7, y + 14, f"Deepest day: {when}", "body", 13 if m else 16, INK), text(ex + 7, y + (30 if m else 34), f"{top_day[1]} contributions", "body", 12 if m else 14, MUTE))
+        side = -1 if q[0] > p.x + p.cw * .55 else 1  # keep the label inside the panel
+        ex, anchor = q[0] + side * (26 if m else 44), "start" if side > 0 else "end"
+        p.add(f'<path d="M{q[0]:.0f} {y:.0f}l{side * (10 if m else 16)} 12H{ex:.0f}" fill="none" stroke="{MAGENTA}"/><circle cx="{q[0]:.1f}" cy="{y:.1f}" r="3.2" fill="{MAGENTA}"/>',
+              text(ex + side * 7, y + 14, f"Deepest day: {when}", "body", 13 if m else 16, INK, anchor), text(ex + side * 7, y + (30 if m else 34), f"{top_day[1]} contributions", "body", 12 if m else 14, MUTE, anchor))
 
 
 # ---------------------------------------------------------------- 6 projects
+N = len(CFG["projects"])
+PROJECT_LINE = "One build worth your time. It opens its repository." if N == 1 else f"{['', '', 'Two', 'Three', 'Four', 'Five', 'Six'][N]} builds worth your time. Each one opens its repository."
+
+
 def projects_head(p):
     p.shaft()
-    p.heading(44, 6, "Brought to the surface", "Four builds worth your time. Each one opens its repository.")
+    p.heading(44, 6, "Brought to the surface", PROJECT_LINE)
 
 
 def art_cicr(w, h, rnd):
@@ -743,7 +758,24 @@ def art_spectral(w, h, rnd):
     return "<style>@keyframes mend{0%,8%{stroke-dashoffset:100}55%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}</style>" + out
 
 
-ART = {"cicr": art_cicr, "eva": art_eva, "mindecho": art_mindecho, "spectral": art_spectral}
+def art_preflight(w, h, rnd):
+    """Loose messages on the left, one ordered document on the right."""
+    dx, dw, dy, dh = w * .56, w * .33, h * .12, h * .76
+    out = ""
+    for i in range(7):
+        x, y, tilt = w * (.05 + .11 * (i % 3)), h * (.1 + .12 * i), rnd.uniform(-9, 9)
+        ty = dy + dh * (.2 + .11 * i)
+        d = f"M{x + 46:.0f} {y + 9:.0f}C{w * .46:.0f} {y + 9:.0f} {w * .44:.0f} {ty:.0f} {dx:.0f} {ty:.0f}"
+        out += (f'<path d="{d}" fill="none" stroke="{BLUE}" stroke-opacity=".6"/><path d="{d}" fill="none" stroke="{CYAN}" stroke-width="2.4" stroke-linecap="round" pathLength="100" stroke-dasharray="10 90" style="animation:flow {3 + i % 3 * .6:.1f}s linear {-i * .7:.1f}s infinite"/>'
+                f'<g transform="rotate({tilt:.0f} {x + 23:.0f} {y + 9:.0f})"><rect x="{x:.0f}" y="{y:.0f}" width="46" height="18" rx="6" fill="#0C1744" stroke="{[CYAN, VIOLET, MAGENTA][i % 3]}" stroke-width="1.4"/><path d="M{x + 8:.0f} {y + 7:.0f}h30M{x + 8:.0f} {y + 12:.0f}h{rnd.randint(10, 24)}" stroke="#fff" stroke-opacity=".65" stroke-width="1.6"/></g>')
+    out += f'<rect x="{dx:.0f}" y="{dy:.0f}" width="{dw:.0f}" height="{dh:.0f}" rx="8" fill="#0B1440" stroke="{CYAN}" stroke-width="1.6"/><path d="M{dx + 12:.0f} {dy + dh * .1:.0f}h{dw * .5:.0f}" stroke="#fff" stroke-width="4" stroke-linecap="round"/>'
+    for i in range(7):
+        y = dy + dh * (.2 + .11 * i)
+        out += f'<circle cx="{dx + 14:.0f}" cy="{y:.0f}" r="2.6" fill="{MAGENTA if i == 3 else CYAN}" style="animation:breathe 3s ease-in-out {i * .3:.1f}s infinite"/><path d="M{dx + 24:.0f} {y:.0f}h{(dw - 38) * rnd.uniform(.6, 1):.0f}" stroke="{INK}" stroke-opacity=".6" stroke-width="2.4" stroke-linecap="round"/>'
+    return out
+
+
+ART = {"preflight": art_preflight, "cicr": art_cicr, "eva": art_eva, "mindecho": art_mindecho, "spectral": art_spectral}
 
 
 def project(p, i, info):
@@ -853,7 +885,7 @@ def sequence():
            ("terminal", 284, 316, terminal, CFG["about"], None),
            ("stack", 596, 742, stack, f"Technologies I use. {skills}.", None),
            ("telemetry", 462, 706, telemetry, f'GitHub activity: {year} contributions in the last year, {DATA["lifetime"]} in total, {DATA["repos"]} public repositories, longest streak {DATA["longest_streak"]} days.', None),
-           ("field", 416, 334, field, f"The last 12 months of contributions drawn as shafts drilled into the ground, {year} in total.", None),
+           ("field", field_shape(False)[1], field_shape(True)[1], field, f"The last 12 months of contributions drawn as shafts drilled into the ground, {year} in total.", None),
            ("projects", 98, 100, projects_head, "Featured projects", None)]
     for i, info in enumerate(CFG["projects"]):
         seq.append((f'project-{info["id"]}', 276 if info["demo"] else 292, 428, lambda p, i=i, info=info: project(p, i, info), f'{info["title"]}: {info["pitch"]} Built with {info["stack"]}. View the code.', "https://github.com/" + info["repo"]))
