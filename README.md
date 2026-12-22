@@ -1,133 +1,32 @@
-<div align="center">
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" align="top" alt="Aman Raj. I build the half of software nobody screenshots. Lately: voice agents, RAG pipelines, AI tools that do something useful."></picture><picture><source media="(max-width: 600px)" srcset="assets/identity-mobile.svg"><img src="assets/identity.svg" width="100%" align="top" alt="Access pass for Aman Raj. Role: Backend-first full-stack developer. Studying: B.Tech Electronics and Computer Science, JIIT Noida, class of 2027. Field record: Hackathon winner, IGDTU at Microsoft Gurugram. Open to: SDE, backend and AI roles."></picture><picture><source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg"><img src="assets/terminal.svg" width="100%" align="top" alt="I like the half of software nobody screenshots: the APIs, auth, data models and deploys that decide whether a product survives real users. I build that part properly, then put a clean front end on top."></picture><picture><source media="(max-width: 600px)" srcset="assets/stack-mobile.svg"><img src="assets/stack.svg" width="100%" align="top" alt="Technologies I use. Interface: React, Next.js, Tailwind, Motion; Services: Node.js, Express, FastAPI, Flask; Intelligence: Gemini, LangChain, PyTorch, TensorFlow, OpenCV; Data: MongoDB, Postgres, Supabase; Bedrock: TypeScript, JavaScript, Python, C++, Docker."></picture><picture><source media="(max-width: 600px)" srcset="assets/telemetry-mobile.svg"><img src="assets/telemetry.svg" width="100%" align="top" alt="GitHub activity: 189 contributions in the last year, 359 in total, 42 public repositories, longest streak 9 days."></picture><picture><source media="(max-width: 600px)" srcset="assets/field-mobile.svg"><img src="assets/field.svg" width="100%" align="top" alt="The last 12 months of contributions drawn as shafts drilled into the ground, 189 in total."></picture><picture><source media="(max-width: 600px)" srcset="assets/projects-mobile.svg"><img src="assets/projects.svg" width="100%" align="top" alt="Featured projects"></picture><a href="https://github.com/amancodes8/CICRCombined"><picture><source media="(max-width: 600px)" srcset="assets/project-cicr-mobile.svg"><img src="assets/project-cicr.svg" width="100%" align="top" alt="CICR Connect: The home base of a college robotics club: teams, projects, meetings, inventory and chat behind role-based access. Built with React, Node.js, Express, MongoDB. View the code."></picture></a><a href="https://cicr-combined.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/demo-cicr-mobile.svg"><img src="assets/demo-cicr.svg" width="100%" align="top" alt="Open the live CICR Connect app"></picture></a><a href="https://github.com/amanraj-ctrl/EVA"><picture><source media="(max-width: 600px)" srcset="assets/project-eva-mobile.svg"><img src="assets/project-eva.svg" width="100%" align="top" alt="EVA: A private, voice-driven assistant for macOS. It runs tools on your machine and asks before it does anything sensitive. Built with TypeScript, Objective-C, Apple Vision. View the code."></picture></a><a href="https://github.com/amancodes8/MindEchoN2"><picture><source media="(max-width: 600px)" srcset="assets/project-mindecho-mobile.svg"><img src="assets/project-mindecho.svg" width="100%" align="top" alt="MindEcho: A wellbeing companion that talks with you, reads emotion from your face inside the browser, and hosts group video calls. Built with React, Node.js, Gemini, Socket.io, Agora. View the code."></picture></a><a href="https://mindechofrontend.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/demo-mindecho-mobile.svg"><img src="assets/demo-mindecho.svg" width="100%" align="top" alt="Open the live MindEcho app"></picture></a><a href="https://github.com/amancodes8/Spectral-Bridge"><picture><source media="(max-width: 600px)" srcset="assets/project-spectral-mobile.svg"><img src="assets/project-spectral.svg" width="100%" align="top" alt="Spectral Bridge: Fills the gaps in broken waveforms: a cubic spline draws the first guess and a residual neural network corrects it. Built with Python, PyTorch, SciPy. View the code."></picture></a><picture><source media="(max-width: 600px)" srcset="assets/core-mobile.svg"><img src="assets/core.svg" width="100%" align="top" alt="You made it to the bottom. Building something that has to hold up? Come and say hello."></picture><a href="https://www.linkedin.com/in/aman-raj-1a318128a/"><picture><source media="(max-width: 600px)" srcset="assets/link-linkedin-mobile.svg"><img src="assets/link-linkedin.svg" width="25%" align="top" alt="LinkedIn"></picture></a><a href="https://amancodes.vercel.app"><picture><source media="(max-width: 600px)" srcset="assets/link-portfolio-mobile.svg"><img src="assets/link-portfolio.svg" width="25%" align="top" alt="Portfolio"></picture></a><a href="https://github.com/amancodes8?tab=repositories"><picture><source media="(max-width: 600px)" srcset="assets/link-github-mobile.svg"><img src="assets/link-github.svg" width="25%" align="top" alt="Repositories"></picture></a><a href="https://www.instagram.com/aman.tripathi2/"><picture><source media="(max-width: 600px)" srcset="assets/link-instagram-mobile.svg"><img src="assets/link-instagram.svg" width="25%" align="top" alt="Instagram"></picture></a><picture><source media="(max-width: 600px)" srcset="assets/base-mobile.svg"><img src="assets/base.svg" width="100%" align="top" alt="Drawn in Python from live GitHub data."></picture></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:4f46e5,100:06b6d4&text=Aman%20Raj&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Software%20Engineer&descAlignY=58&descSize=18&animation=twinkling" width="100%" alt="Aman Raj — Software Engineer" />
+<details>
+<summary>Read this page as plain text</summary>
 
-<a href="https://github.com/amancodes8">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=Backend-first+full-stack+developer.;I+turn+ideas+into+APIs+people+can+depend+on.;Building+voice+agents%2C+RAG+pipelines+and+AI+tools.;Hackathon+winner+%C2%B7+JIIT+Noida+%2727." alt="Typing intro" />
-</a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/aman-raj-1a318128a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:amancodes6@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=06b6d4" alt="Email" /></a>
-<a href="https://instagram.com/aman.tripathi2"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<img src="https://komarev.com/ghpvc/?username=amancodes8&style=for-the-badge&color=4f46e5&label=PROFILE+VIEWS" alt="Profile views" />
-
-</div>
-
-<br/>
-
-## Hi, I'm Aman
+**Aman Raj.** I build the half of software nobody screenshots.
 
 I like the half of software nobody screenshots: the APIs, auth, data models and deploys that decide whether a product survives real users. I build that part properly, then put a clean front end on top.
 
-Lately that means **voice agents, RAG pipelines and AI tools** that do something useful instead of just demoing well.
+- **Role:** Backend-first full-stack developer
+- **Studying:** B.Tech Electronics and Computer Science, JIIT Noida, class of 2027
+- **Field record:** Hackathon winner, IGDTU at Microsoft Gurugram
+- **Open to:** SDE, backend and AI roles
 
-<table>
-  <tr>
-    <td align="center" width="25%"><h3>150+</h3>API endpoints shipped on one platform</td>
-    <td align="center" width="25%"><h3>45+</h3>public repositories</td>
-    <td align="center" width="25%"><h3>Winner</h3>IGDTU hackathon at Microsoft Gurugram</td>
-    <td align="center" width="25%"><h3>2027</h3>B.Tech ECS, JIIT Noida</td>
-  </tr>
-</table>
+**Tools**
 
-**Open to** SDE and backend / AI roles, and to anyone building something ambitious. [Say hi on LinkedIn](https://www.linkedin.com/in/aman-raj-1a318128a/).
+- **Interface:** React, Next.js, Tailwind, Motion
+- **Services:** Node.js, Express, FastAPI, Flask
+- **Intelligence:** Gemini, LangChain, PyTorch, TensorFlow, OpenCV
+- **Data:** MongoDB, Postgres, Supabase
+- **Bedrock:** TypeScript, JavaScript, Python, C++, Docker
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
+**Projects**
 
-## Featured work
+- [CICR Connect](https://github.com/amancodes8/CICRCombined): The home base of a college robotics club: teams, projects, meetings, inventory and chat behind role-based access. [Live app](https://cicr-combined.vercel.app)
+- [EVA](https://github.com/amanraj-ctrl/EVA): A private, voice-driven assistant for macOS. It runs tools on your machine and asks before it does anything sensitive.
+- [MindEcho](https://github.com/amancodes8/MindEchoN2): A wellbeing companion that talks with you, reads emotion from your face inside the browser, and hosts group video calls. [Live app](https://mindechofrontend.vercel.app)
+- [Spectral Bridge](https://github.com/amancodes8/Spectral-Bridge): Fills the gaps in broken waveforms: a cubic spline draws the first guess and a residual neural network corrects it.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/amancodes8/CICRCombined">CICR Connect</a></h3>
-      <p>Invite-only platform for a college robotics society: teams, events, projects, meetings, inventory, chat and alumni, with role-based access from admin to fresher.</p>
-      <p><b>150+ endpoints · 30 schemas · JWT + RBAC · AES-256-GCM</b></p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/amancodes8/MindEchoN2">MindEcho</a></h3>
-      <p>A voice agent built on the MERN stack, with the backend deployed on Render and data on MongoDB Atlas.</p>
-      <p><b>Voice-first · MERN · Render + Atlas</b></p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/amancodes8/Hackfest2.0">Enterprise BRD AI</a></h3>
-      <p>Hackathon build that turns raw business communication (pasted text, uploaded files) into structured enterprise Business Requirement Documents using Gemini.</p>
-      <p><b>Gemini API · live generation progress · file uploads</b></p>
-      <img src="https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/amancodes8/Calces">Calces</a></h3>
-      <p>A React + Vite web app.</p>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>More things I've built</b></summary>
-<br/>
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Healio** | Food recognition and nutrition tracking from text or a photo | FastAPI, Supabase, LogMeal, USDA FoodData Central |
-| **SahyogBot** | Multilingual, voice-first assistant that matches people to government schemes | React, FastAPI, LangChain, FAISS RAG |
-| **KMRL Knowledge Hub** | English and Malayalam document pipeline: OCR, summarization, NER, classification | Python, Tesseract, PyMuPDF, T5, Flask |
+**Find me:** [LinkedIn](https://www.linkedin.com/in/aman-raj-1a318128a/), [Portfolio](https://amancodes.vercel.app), [Repositories](https://github.com/amancodes8?tab=repositories), [Instagram](https://www.instagram.com/aman.tripathi2/)
 
 </details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
-
-## Toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nodejs,express,fastapi,flask,tailwind&perline=10" alt="Languages and frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,supabase,docker,git,tensorflow,opencv,arduino,figma,vercel&perline=10" alt="Data, ML and tooling" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/RAG-4f46e5?style=for-the-badge" alt="RAG" />
-<img src="https://img.shields.io/badge/Render-0f172a?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
-<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:4f46e5,50:06b6d4,100:4f46e5" width="100%" alt="" />
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=amancodes8&show_icons=true&hide_border=true&bg_color=00000000&title_color=06b6d4&icon_color=4f46e5&text_color=94a3b8&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amancodes8&layout=compact&hide_border=true&bg_color=00000000&title_color=06b6d4&text_color=94a3b8&langs_count=6" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=amancodes8&hide_border=true&background=00000000&ring=4f46e5&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=94a3b8&currStreakNum=94a3b8&sideNums=94a3b8&dates=64748b&stroke=1e293b" alt="Contribution streak" />
-
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:06b6d4,50:4f46e5,100:0f172a" width="100%" alt="" />
-
-</div>
